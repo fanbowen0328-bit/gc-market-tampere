@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 1. SEO 核心标签 -->
+    <title>佳禾超市（坦佩雷店） | GC Market Tampere - Aasialainen Kauppa</title>
+    <meta name="description" content="佳禾超市 GC Market Tampere 位于坦佩雷市中心，提供丰富新鲜的中国、日本、韩国、泰国及越南亚洲食品、调料、冷冻海鲜与米面粮油。Asian market in Tampere, Finland.">
+    <meta name="keywords" content="佳禾超市, 坦佩雷, GC Market, Tampere, Aasialainen kauppa, Asian market, 芬兰亚超, 亚洲超市">
+    <meta name="author" content="GC Market Tampere">
+
+    <!-- 2. Open Graph / 社交媒体分享标签 -->
+    <meta property="og:title" content="佳禾超市（坦佩雷店） | GC Market Tampere">
+    <meta property="og:description" content="您的亚洲美食首选：地道食材、每周特惠、新鲜蔬菜与冷冻海鲜。地址：Rautatienkatu 20 LH2, Tampere">
+    <meta property="og:image" content="images/logo/logo.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- 3. Favicon 网站图标 -->
+    <link rel="icon" href="images/logo/logo.jpg" type="image/jpeg">
+
+    <!-- 4. Bootstrap 5 CSS & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- 5. 引入外部样式文件 style.css -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- 6. Google 本地商家结构化数据 (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GroceryStore",
+      "name": "佳禾超市 GC Market Tampere",
+      "image": "images/logo/logo.jpg",
+      "telephone": "+358451187089",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rautatienkatu 20 LH2",
+        "addressLocality": "Tampere",
+        "postalCode": "33100",
+        "addressCountry": "FI"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 61.4981882,
+        "longitude": 23.7709322
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday"],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="images/logo/logo.jpg" alt="佳禾超市 GC Market Logo" height="45" width="45" class="me-2 rounded">
+            <span class="fw-bold">佳禾超市 GC Market</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#" data-i18n="nav_home">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#why-us" data-i18n="nav_why">选择我们</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#categories" data-i18n="nav_cat">商品分类</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#specials" data-i18n="nav_specials">本周特惠</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact" data-i18n="nav_contact">联系我们</a>
+                </li>
+                
+                <!-- 多语言切换按钮组 (ZH / FI / EN / VI / TH) -->
+                <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                    <div class="btn-group btn-group-sm" role="group" aria-label="Language Selector">
+                        <button type="button" class="btn btn-outline-light lang-btn active" onclick="changeLang('zh')">中文</button>
+                        <button type="button" class="btn btn-outline-light lang-btn" onclick="changeLang('fi')">FI</button>
+                        <button type="button" class="btn btn-outline-light lang-btn" onclick="changeLang('en')">EN</button>
+                        <button type="button" class="btn btn-outline-light lang-btn" onclick="changeLang('vi')">VI</button>
+                        <button type="button" class="btn btn-outline-light lang-btn" onclick="changeLang('th')">TH</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero 头部视窗 -->
+<header class="hero text-white">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <h1 class="display-4 fw-bold mb-2" data-i18n="hero_title">佳禾超市（坦佩雷店）</h1>
+                <h4 class="mb-4 text-warning fw-normal">GC Market Tampere</h4>
+                <p class="lead mb-4" data-i18n="hero_desc">
+                    您的亚洲美食首选：中国 · 日本 · 韩国 · 泰国 · 越南 等多国地道食材与调料
+                </p>
+                <a href="#specials" class="btn btn-warning btn-lg px-4 gap-3 fw-bold shadow">
+                    <i class="bi bi-fire me-1"></i> <span data-i18n="hero_btn">查看本周特惠</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- 为什么选择我们 -->
+<section id="why-us" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-i18n="why_title">为什么选择佳禾超市？</h2>
+        <div class="row g-4 text-center">
+            <div class="col-6 col-md-3">
+                <div class="p-4 bg-white rounded shadow-sm h-100 feature-box">
+                    <div class="display-4 mb-2">🥬</div>
+                    <h5 class="fw-bold" data-i18n="feat1_title">新鲜食材</h5>
+                    <p class="text-muted small mb-0" data-i18n="feat1_desc">每日精选蔬菜与亚洲特色食材</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="p-4 bg-white rounded shadow-sm h-100 feature-box">
+                    <div class="display-4 mb-2">🦐</div>
+                    <h5 class="fw-bold" data-i18n="feat2_title">冷冻海鲜</h5>
+                    <p class="text-muted small mb-0" data-i18n="feat2_desc">品种丰富的冷冻海鲜与肉类</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="p-4 bg-white rounded shadow-sm h-100 feature-box">
+                    <div class="display-4 mb-2">🍜</div>
+                    <h5 class="fw-bold" data-i18n="feat3_title">地道风味</h5>
+                    <p class="text-muted small mb-0" data-i18n="feat3_desc">汇聚多国地道零食与优质主食</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="p-4 bg-white rounded shadow-sm h-100 feature-box">
+                    <div class="display-4 mb-2">🔥</div>
+                    <h5 class="fw-bold" data-i18n="feat4_title">每周特惠</h5>
+                    <p class="text-muted small mb-0" data-i18n="feat4_desc">超值折价，每周定期更新</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 门店环境 -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-i18n="store_title">门店环境</h2>
+        <div class="row g-4">
+            <div class="col-6 col-md-4">
+                <div class="store-img-wrapper shadow-sm">
+                    <img src="images/store/inside1.jpg" loading="lazy" class="img-fluid w-100" alt="佳禾超市货架与亚洲食品">
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="store-img-wrapper shadow-sm">
+                    <img src="images/store/inside2.jpg" loading="lazy" class="img-fluid w-100" alt="佳禾超市冷冻食品区">
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="store-img-wrapper shadow-sm">
+                    <img src="images/store/inside3.jpg" loading="lazy" class="img-fluid w-100" alt="佳禾超市零食与饮料专区">
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="store-img-wrapper shadow-sm">
+                    <img src="images/store/inside4.jpg" loading="lazy" class="img-fluid w-100" alt="佳禾超市调味品专区">
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="store-img-wrapper shadow-sm">
+                    <img src="images/store/inside5.jpg" loading="lazy" class="img-fluid w-100" alt="佳禾超市新鲜蔬菜区">
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="store-img-wrapper shadow-sm">
+                    <img src="images/store/inside6.jpg" loading="lazy" class="img-fluid w-100" alt="佳禾超市门店内部概览">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 本周特惠 -->
+<section id="specials" class="py-5 bg-warning bg-gradient text-dark">
+    <div class="container text-center py-3">
+        <h2 class="mb-3 fw-bold" data-i18n="specials_title">🔥 本周特惠</h2>
+        <p class="lead mb-4" data-i18n="specials_desc">每周都会更新最新优惠商品，欢迎到店选购！</p>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <img src="images/specials/weekly-special.jpg" loading="lazy" class="img-fluid rounded shadow-lg" alt="佳禾超市本周特惠宣传海报 GC Market Tampere Weekly Offers">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 商品分类 -->
+<section id="categories" class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-i18n="cat_title">商品分类</h2>
+        <div class="row g-3 g-md-4">
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center p-3 shadow-sm category-card">
+                    <div class="fs-1 mb-2">🍚</div>
+                    <h5 class="card-title fw-bold" data-i18n="cat_1">米面粮油</h5>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center p-3 shadow-sm category-card">
+                    <div class="fs-1 mb-2">🍜</div>
+                    <h5 class="card-title fw-bold" data-i18n="cat_2">方便食品</h5>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center p-3 shadow-sm category-card">
+                    <div class="fs-1 mb-2">🥤</div>
+                    <h5 class="card-title fw-bold" data-i18n="cat_3">饮料冲调</h5>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center p-3 shadow-sm category-card">
+                    <div class="fs-1 mb-2">🍬</div>
+                    <h5 class="card-title fw-bold" data-i18n="cat_4">休闲零食</h5>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center p-3 shadow-sm category-card">
+                    <div class="fs-1 mb-2">🐟</div>
+                    <h5 class="card-title fw-bold" data-i18n="cat_5">生鲜海鲜</h5>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center p-3 shadow-sm category-card">
+                    <div class="fs-1 mb-2">🧂</div>
+                    <h5 class="card-title fw-bold" data-i18n="cat_6">酱料调味</h5>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center p-3 shadow-sm category-card">
+                    <div class="fs-1 mb-2">🍵</div>
+                    <h5 class="card-title fw-bold" data-i18n="cat_7">品质茶叶</h5>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 text-center p-3 shadow-sm category-card">
+                    <div class="fs-1 mb-2">🥟</div>
+                    <h5 class="card-title fw-bold" data-i18n="cat_8">冷冻食品</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 联系我们 / Google 地图 -->
+<footer id="contact" class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row gy-4">
+            <!-- 信息栏 -->
+            <div class="col-lg-5">
+                <h4 class="fw-bold text-warning mb-3" data-i18n="contact_title">佳禾超市（坦佩雷店）</h4>
+                <p class="mb-2">
+                    📍 <strong data-i18n="label_address">地址：</strong>
+                    <a href="https://maps.google.com/?q=Rautatienkatu+20+LH2,+33100+Tampere" target="_blank" rel="noopener noreferrer" class="footer-link">
+                        Rautatienkatu 20 LH2, 33100 Tampere
+                    </a>
+                </p>
+                <p class="mb-4">
+                    ☎ <strong data-i18n="label_phone">电话：</strong>
+                    <a href="tel:0451187089" class="footer-link">045 118 7089</a>
+                </p>
+
+                <h5 class="fw-bold mb-3" data-i18n="hours_title">🕒 营业时间</h5>
+                <ul class="list-unstyled text-white-50">
+                    <li data-i18n="hours_weekdays">周一至周五：09:00 – 20:00</li>
+                    <li data-i18n="hours_saturday">周六：09:00 – 18:00</li>
+                    <li data-i18n="hours_sunday">周日及公众假期：10:00 – 18:00</li>
+                </ul>
+            </div>
+
+            <!-- Google 地图嵌入栏 -->
+            <div class="col-lg-7">
+                <div class="map-container h-100" style="min-height: 250px;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1882.351725350993!2d23.7709322!3d61.4981882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468edf53fa093a1d%3A0x6b8eb7c55cb0f9f3!2sRautatienkatu%2020%2C%2033100%20Tampere!5e0!2m2!1szh-CN!2sfi!4v1700000000000!5m2!1szh-CN!2sfi" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; min-height: 260px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-4 border-secondary">
+        <div class="text-center text-white-50 small">
+            © 2026 GC Market Tampere. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- 多语言控制脚本 -->
+<script>
+    const i18nData = {
+        zh: {
+            nav_home: "首页",
+            nav_why: "选择我们",
+            nav_cat: "商品分类",
+            nav_specials: "本周特惠",
+            nav_contact: "联系我们",
+            hero_title: "佳禾超市（坦佩雷店）",
+            hero_desc: "您的亚洲美食首选：中国 · 日本 · 韩国 · 泰国 · 越南 等多国地道食材与调料",
+            hero_btn: "查看本周特惠",
+            why_title: "为什么选择佳禾超市？",
+            feat1_title: "新鲜食材",
+            feat1_desc: "每日精选蔬菜与亚洲特色食材",
+            feat2_title: "冷冻海鲜",
+            feat2_desc: "品种丰富的冷冻海鲜与肉类",
+            feat3_title: "地道风味",
+            feat3_desc: "汇聚多国地道零食与优质主食",
+            feat4_title: "每周特惠",
+            feat4_desc: "超值折价，每周定期更新",
+            store_title: "门店环境",
+            specials_title: "🔥 本周特惠",
+            specials_desc: "每周都会更新最新优惠商品，欢迎到店选购！",
+            cat_title: "商品分类",
+            cat_1: "米面粮油",
+            cat_2: "方便食品",
+            cat_3: "饮料冲调",
+            cat_4: "休闲零食",
+            cat_5: "生鲜海鲜",
+            cat_6: "酱料调味",
+            cat_7: "品质茶叶",
+            cat_8: "冷冻食品",
+            contact_title: "佳禾超市（坦佩雷店）",
+            label_address: "地址：",
+            label_phone: "电话：",
+            hours_title: "🕒 营业时间",
+            hours_weekdays: "周一至周五：09:00 – 20:00",
+            hours_saturday: "周六：09:00 – 18:00",
+            hours_sunday: "周日及公众假期：10:00 – 18:00"
+        },
+        fi: {
+            nav_home: "Etusivu",
+            nav_why: "Miksi me",
+            nav_cat: "Tuotteet",
+            nav_specials: "Tarjoukset",
+            nav_contact: "Yhteystiedot",
+            hero_title: "GC Market Tampere",
+            hero_desc: "Aasiakauppasi Tampereella: Aitoja aineksia Kiinasta, Japanista, Koreasta, Thaimaasta ja Vietnamista.",
+            hero_btn: "Katso viikon tarjoukset",
+            why_title: "Miksi valita GC Market?",
+            feat1_title: "Tuoreet ainekset",
+            feat1_desc: "Päivittäin valikoituja aasialaisia kasviksia",
+            feat2_title: "Pakasteet & Merenelävät",
+            feat2_desc: "Laaja valikoima mereneläviä ja lihaa",
+            feat3_title: "Aitoja makuja",
+            feat3_desc: "Aasialaisia herkkuja ja elintarvikkeita",
+            feat4_title: "Viikoittaiset tarjoukset",
+            feat4_desc: "Päivitetyt edut ja erikoistarjoukset joka viikko",
+            store_title: "Myymälämme",
+            specials_title: "🔥 Viikon tarjoukset",
+            specials_desc: "Päivitämme parhaat tarjoukset joka viikko, tervetuloa ostoksille!",
+            cat_title: "Tuoteryhmät",
+            cat_1: "Riisit & Nuudelit",
+            cat_2: "Pikanuudelit & Valmisruoat",
+            cat_3: "Juomat & Tee",
+            cat_4: "Naposteltavat & Herkut",
+            cat_5: "Tuoreet tuotteet & Merenelävät",
+            cat_6: "Kastikkeet & Mausteet",
+            cat_7: "Tee",
+            cat_8: "Pakasteet",
+            contact_title: "GC Market Tampere",
+            label_address: "Osoite: ",
+            label_phone: "Puh: ",
+            hours_title: "🕒 Aukioloajat",
+            hours_weekdays: "Ma – Pe: 09:00 – 20:00",
+            hours_saturday: "La: 09:00 – 18:00",
+            hours_sunday: "Su & Pyhät: 10:00 – 18:00"
+        },
+        en: {
+            nav_home: "Home",
+            nav_why: "Why Us",
+            nav_cat: "Categories",
+            nav_specials: "Weekly Deals",
+            nav_contact: "Contact Us",
+            hero_title: "GC Market Tampere",
+            hero_desc: "Your premier Asian supermarket in Tampere: Authentic ingredients from China, Japan, Korea, Thailand, Vietnam & more.",
+            hero_btn: "View Weekly Deals",
+            why_title: "Why Choose GC Market?",
+            feat1_title: "Fresh Ingredients",
+            feat1_desc: "Daily selected Asian fresh produce",
+            feat2_title: "Frozen Seafood",
+            feat2_desc: "Wide variety of frozen seafood & meats",
+            feat3_title: "Authentic Flavors",
+            feat3_desc: "Top quality Asian snacks & staple foods",
+            feat4_title: "Weekly Specials",
+            feat4_desc: "Great discounts updated every single week",
+            store_title: "Store Gallery",
+            specials_title: "🔥 Weekly Specials",
+            specials_desc: "Fresh deals updated every week. Visit us in store!",
+            cat_title: "Product Categories",
+            cat_1: "Rice & Noodles",
+            cat_2: "Instant Food",
+            cat_3: "Beverages & Drinks",
+            cat_4: "Snacks & Sweets",
+            cat_5: "Seafood & Fresh",
+            cat_6: "Sauces & Seasonings",
+            cat_7: "Quality Tea",
+            cat_8: "Frozen Food",
+            contact_title: "GC Market Tampere",
+            label_address: "Address: ",
+            label_phone: "Tel: ",
+            hours_title: "🕒 Opening Hours",
+            hours_weekdays: "Mon – Fri: 09:00 – 20:00",
+            hours_saturday: "Sat: 09:00 – 18:00",
+            hours_sunday: "Sun & Public Holidays: 10:00 – 18:00"
+        },
+        vi: {
+            nav_home: "Trang chủ",
+            nav_why: "Tại sao chọn chúng tôi",
+            nav_cat: "Danh mục",
+            nav_specials: "Khuyến mãi",
+            nav_contact: "Liên hệ",
+            hero_title: "Siêu thị GC Market Tampere",
+            hero_desc: "Lựa chọn hàng đầu cho thực phẩm Châu Á: Trung Quốc, Nhật Bản, Hàn Quốc, Thái Lan, Việt Nam...",
+            hero_btn: "Xem khuyến mãi tuần này",
+            why_title: "Tại sao chọn GC Market?",
+            feat1_title: "Thực phẩm tươi sống",
+            feat1_desc: "Rau củ và nguyên liệu Châu Á tươi ngon mỗi ngày",
+            feat2_title: "Hải sản đông lạnh",
+            feat2_desc: "Đa dạng các loại hải sản và thịt đông lạnh",
+            feat3_title: "Hương vị chuẩn vị",
+            feat3_desc: "Hội tụ đồ ăn vặt và thực phẩm chính gốc Châu Á",
+            feat4_title: "Khuyến mãi hàng tuần",
+            feat4_desc: "Ưu đãi hấp dẫn, cập nhật định kỳ mỗi tuần",
+            store_title: "Hình ảnh cửa hàng",
+            specials_title: "🔥 Khuyến mãi tuần này",
+            specials_desc: "Cập nhật các sản phẩm ưu đãi mới nhất mỗi tuần, mời bạn ghé mua!",
+            cat_title: "Danh mục sản phẩm",
+            cat_1: "Gạo & Mì",
+            cat_2: "Đồ ăn ăn liền",
+            cat_3: "Đồ uống & Trà",
+            cat_4: "Đồ ăn vặt",
+            cat_5: "Hải sản tươi sống",
+            cat_6: "Gia vị & Nước chấm",
+            cat_7: "Trà ngon",
+            cat_8: "Thực phẩm đông lạnh",
+            contact_title: "GC Market Tampere",
+            label_address: "Địa chỉ: ",
+            label_phone: "Điện thoại: ",
+            hours_title: "🕒 Giờ mở cửa",
+            hours_weekdays: "Thứ 2 – Thứ 6: 09:00 – 20:00",
+            hours_saturday: "Thứ 7: 09:00 – 18:00",
+            hours_sunday: "Chủ nhật & Ngày lễ: 10:00 – 18:00"
+        },
+        th: {
+            nav_home: "หน้าแรก",
+            nav_why: "ทำไมต้องเลือกเรา",
+            nav_cat: "หมวดหมู่สินค้า",
+            nav_specials: "โปรโมชั่น",
+            nav_contact: "ติดต่อเรา",
+            hero_title: "ซูเปอร์มาร์เก็ต GC Market Tampere",
+            hero_desc: "แหล่งรวมวัตถุดิบเอเชียชั้นนำ: จีน ญี่ปุ่น เกาหลี ไทย เวียดนาม และอื่นๆ",
+            hero_btn: "ดูโปรโมชั่นประจำสัปดาห์",
+            why_title: "ทำไมต้องเลือก GC Market?",
+            feat1_title: "วัตถุดิบสดใหม่",
+            feat1_desc: "ผักสดและวัตถุดิบเอเชียคัดสรรทุกวัน",
+            feat2_title: "อาหารทะเลแช่แข็ง",
+            feat2_desc: "อาหารทะเลและเนื้อสัตว์แช่แข็งหลากหลาย",
+            feat3_title: "รสชาติต้นตำรับ",
+            feat3_desc: "รวมขนมและอาหารหลักจากเอเชีย",
+            feat4_title: "โปรโมชั่นประจำสัปดาห์",
+            feat4_desc: "สินค้าราคาพิเศษ อัปเดตทุกสัปดาห์",
+            store_title: "บรรยากาศภายในร้าน",
+            specials_title: "🔥 โปรโมชั่นประจำสัปดาห์",
+            specials_desc: "อัปเดตสินค้าราคาพิเศษทุกสัปดาห์ แวะมาช้อปกันได้เลย!",
+            cat_title: "หมวดหมู่สินค้า",
+            cat_1: "ข้าวและเส้น",
+            cat_2: "อาหารสำเร็จรูป",
+            cat_3: "เครื่องดื่ม",
+            cat_4: "ขนมทานเล่น",
+            cat_5: "อาหารทะเลสด",
+            cat_6: "เครื่องปรุงรส",
+            cat_7: "ชาคุณภาพ",
+            cat_8: "อาหารแช่แข็ง",
+            contact_title: "GC Market Tampere",
+            label_address: "ที่อยู่: ",
+            label_phone: "โทร: ",
+            hours_title: "🕒 เวลาทำการ",
+            hours_weekdays: "จันทร์ – ศุกร์: 09:00 – 20:00",
+            hours_saturday: "เสาร์: 09:00 – 18:00",
+            hours_sunday: "อาทิตย์ & วันหยุดนักขัตฤกษ์: 10:00 – 18:00"
+        }
+    };
+
+    function changeLang(lang) {
+        localStorage.setItem('gc_market_lang', lang);
+
+        const buttons = document.querySelectorAll('.lang-btn');
+        buttons.forEach(btn => {
+            const btnText = btn.textContent.trim().toLowerCase();
+            if ((lang === 'zh' && btn.textContent.includes('中文')) || 
+                (lang === 'fi' && btnText === 'fi') ||
+                (lang === 'en' && btnText === 'en') ||
+                (lang === 'vi' && btnText === 'vi') ||
+                (lang === 'th' && btnText === 'th')) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+
+        const elements = document.querySelectorAll('[data-i18n]');
+        elements.forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            if (i18nData[lang] && i18nData[lang][key]) {
+                el.textContent = i18nData[lang][key];
+            }
+        });
+
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedLang = localStorage.getItem('gc_market_lang') || 'zh';
+        changeLang(savedLang);
+    });
+</script>
+
+</body>
+</html>

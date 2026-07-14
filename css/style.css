@@ -1,0 +1,180 @@
+/* ===========================
+   GC Market Tampere - style.css
+=========================== */
+
+/* 1. 基础全局样式 */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    background: #f8f9fa;
+    color: #333;
+}
+
+/* 2. 导航栏 */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,.15);
+}
+
+.navbar-brand img {
+    border-radius: 6px;
+}
+
+.nav-link {
+    font-size: 16px;
+    margin-left: 12px;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* 3. Hero 门头区域 */
+.hero {
+    background:
+        linear-gradient(
+            rgba(0,0,0,.55),
+            rgba(0,0,0,.55)
+        ),
+        url("../images/hero-bg.jpg"); /* 请确保文件名与 images 文件夹内一致 */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.hero h4 {
+    color: #ffc107;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 650px;
+}
+
+/* 仅针对 Hero 内的主按钮进行样式强化 */
+.hero .btn-warning {
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 40px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.hero .btn-warning:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255, 193, 7, 0.4);
+}
+
+/* 4. 通用标题 */
+section h2 {
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+/* 5. 商品与特性卡片 */
+.card, .feature-box {
+    border: none;
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.card:hover, .feature-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.15) !important;
+}
+
+.card h2 {
+    font-size: 48px;
+}
+
+.card h5 {
+    margin-top: 15px;
+}
+
+/* 6. 门店图片 Hover 放大控制（限定区域，防止全局布局抖动） */
+.store-img-wrapper {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.store-img-wrapper img {
+    transition: transform 0.3s ease;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.store-img-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* 7. Footer 页脚与地图 */
+footer {
+    background: #1a1a1a;
+}
+
+footer h3, footer h4 {
+    color: #ffc107;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+.map-container {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* 8. 语言按钮样式适配 */
+.lang-btn {
+    font-size: 0.85rem;
+    padding: 3px 8px;
+    cursor: pointer;
+}
+
+.lang-btn.active {
+    font-weight: bold;
+    background-color: #ffc107 !important;
+    color: #000 !important;
+}
+
+/* 9. 移动端响应式适配 */
+@media(max-width: 768px) {
+    .hero {
+        min-height: 420px;
+        text-align: center;
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h4 {
+        font-size: 20px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .navbar-brand img {
+        height: 40px;
+    }
+}
